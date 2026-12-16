@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/k4-six-goods-efx-menu-number). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Exact EFX Menu Number for Four Agents and Six Goods
 
 Complete resolution of the first open question in **Problem 4 (Menus)** from Marcin Anholcer, Maciej Bartkowiak, Bartłomiej Bosek, and Jarosław Grytczuk, *First in, last out: fair drafts along a line and in the long run* ([arXiv:2612.02800](https://arxiv.org/abs/2612.02800), December 2026).
